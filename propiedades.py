@@ -1,3 +1,23 @@
+from validaciones import elegir, leer_entero
+from math import isfinite
+
+
+# Datos permitidos por el sistema
+TIPOS = ["Casa", "Departamento"]
+
+CIUDADES = [
+    "Resistencia",
+    "Corrientes",
+    "Paso de la Patria",
+    "Empedrado",
+    "Sáenz Peña"
+]
+
+ESTADOS = ["Disponible", "Alquilada", "No disponible"]
+
+
+def leer_precio(mensaje):
+    while True:
         dato = input(mensaje).strip().replace(",", ".")
         try:
             precio = float(dato)
