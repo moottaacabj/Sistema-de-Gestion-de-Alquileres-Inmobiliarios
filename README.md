@@ -5,6 +5,7 @@
 - Universidad Tecnológica Nacional – Facultad Regional Resistencia
 - Ingeniería en Sistemas de Información - Algoritmos y Estructuras de Datos.
 
+## Autores
 
 - Cimbaro Canella, Lucas
 - Motta Bittencurt, Constanza
