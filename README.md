@@ -7,7 +7,7 @@
 
 ## Autores
 
-- Cimbaro Canella, Lucas
+- Cimbaro Canella Alcaraz, Lucas Leonel
 - Motta Bittencurt, Constanza
 
 ## Descripción
